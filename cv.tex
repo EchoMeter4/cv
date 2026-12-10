@@ -1,0 +1,232 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[spanish]{babel}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+\usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+\vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+\item\small{
+{#1 \vspace{-2pt}}
+}
+}
+
+\newcommand{\resumeSubheading}[4]{
+\vspace{-2pt}\item
+\begin{tabular*}
+  {0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+  \textbf{#1} & #2 \\
+  \textit{\small#3} & \textit{\small #4} \\
+\end{tabular*}
+\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+\item
+\begin{tabular*}
+  {0.97\textwidth}{l@{\extracolsep{\fill}}r}
+  \textit{\small#1} & \textit{\small #2} \\
+\end{tabular*}
+\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+\item
+\begin{tabular*}
+  {0.97\textwidth}{l@{\extracolsep{\fill}}r}
+  \small#1 & #2 \\
+\end{tabular*}
+\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{
+\begin{itemize}
+  [leftmargin=0.15in, label={}]}
+  \newcommand{\resumeSubHeadingListEnd}{
+\end{itemize}
+}
+\newcommand{\resumeItemListStart}{
+\begin{itemize}
+  }
+  \newcommand{\resumeItemListEnd}{
+\end{itemize}
+\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+  \textbf{\Large \scshape Angel Gael Tovar Serratos} \\ \vspace{1pt}
+  {\scshape Desarrollador Full Stack} \\ \vspace{1pt}
+  \small +52 998 697 4158 $|$ \href{mailto:gaeltovar04@gmail.com}{\underline{gaeltovar04@gmail.com}} $|$
+  \href{https://www.linkedin.com/in/gael-tovar}{\underline{linkedin.com/in/gael-tovar}}
+\end{center}
+
+
+\section{Perfil}
+\small{Desarrollador Full Stack con experiencia profesional en desarrollo web y automatización, trabajando con Laravel, Vue, MariaDB y Python en entornos colaborativos y con resultados de impacto medible. Actualmente cursando Tecnologías de la Información e Innovación Digital en la Universidad Politécnica de Querétaro.}
+
+%-----------EDUCATION-----------
+
+
+\section{Educación}
+\resumeSubHeadingListStart
+\resumeSubheading
+{Universidad Politécnica de Querétaro}{Querétaro, Qro}
+{Tecnologías de la Información e Innovación Digital}{Graduación Estimada: 2027}
+\resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+
+
+\section{Experiencia}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Desarrollador Full Stack Junior}{Julio 2024 -- Presente}
+{Centris Information Services}{Querétaro, Qro}
+\resumeItemListStart
+\resumeItem{Diseñé e implementé un sistema de gestión de solicitudes (vacaciones, tiempo extra, etc.) usando Laravel, Vue y MariaDB en coordinación con los equipos de Recursos Humanos, reduciendo el tiempo de procesamiento en 4 horas diarias.}
+\resumeItem{Identifiqué y corregí un antipatrón de la arquitectura MVC del proyecto de Laravel, refactorizando código de controladores sobrecargados a una capa de servicios, patrón adoptado por el equipo como estándar del proyecto.}
+\resumeItem{Identifiqué y corregí una vulnerabilidad con el manejo de datos sensibles implementando hashing con bcrypt para proteger información de usuarios en base de datos.}
+\resumeItem{Diseñé e implementé gestión de activos por empleado y digitalización de cartas responsivas en un sistema de inventario en coordinación con el departamento de IT y Recursos Humanos, consolidando altas, bajas y manejo de responsivas en una sola interfaz, reduciendo el tiempo de registro.}
+\resumeItemListEnd
+
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+\resumeSubheading
+{Empleado de Back-Office}{Abril 2024 -- Junio 2024}
+{Centris Information Services}{Querétaro, Qro}
+\resumeItemListStart
+\resumeItem{Implementé scripts en Python con Selenium para automatizar la reconciliación de horas, reduciendo el tiempo de procesamiento manual en 5 horas diarias.}
+\resumeItem{Desarrollé dashboards en Grafana conectados a MariaDB para el monitoreo de KPIs del área de back-office.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+
+
+\section{Liderazgo y Actividades}
+\resumeSubHeadingListStart
+\resumeSubheading
+{Supervisor de Atención al Cliente | Único Responsable del Programa}{Abril 2023 -- Enero 2024}
+{Centris Information Services}{Querétaro, Qro}
+\resumeItemListStart
+\resumeItem{Gestioné un programa de servicio al cliente en coordinación con múltiples departamentos, siendo el único miembro de la empresa a cargo de operaciones, QA, capacitación, reportes y comunicación con el cliente para dicho programa, incluyendo la apertura de una nueva línea de negocio.}
+\resumeItem{Creé la estructura de QA del programa, desarrollando dashboards y formularios de QA automatizados en Google Sheets utilizando Apps Script, mejorando la visualización de KPIs y reduciendo el trabajo administrativo en 2 horas semanales.}
+\resumeItem{Desarrollé la estructura de capacitación del programa, la cual usé para capacitar tres generaciones de nuevos agentes.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+
+
+\section{Habilidades}
+\begin{itemize}
+  [leftmargin=0.15in, label={}]
+  \small{\item{
+  \textbf{Idiomas}{: Español nativo, Inglés avanzado (C1 - TOEFL ITP - 2025)} \\
+  \textbf{Backend}{: PHP, Laravel} \\
+  \textbf{Frontend}{: JavaScript, Vue, Tailwind CSS} \\
+  \textbf{Bases de Datos}{: PostgreSQL, MySQL, MariaDB} \\
+  \textbf{Automatización/Datos}{: Python, Selenium, Grafana} \\
+  \textbf{Herramientas}{: Git, Docker, Figma} \\
+  \textbf{Competencias}{: Presentaciones, Capacitación, Liderazgo, Comunicación Efectiva} \\
+  }}
+\end{itemize}
+
+%-------------------------------------------
+\end{document}
+
+
+
+
+
+
+
